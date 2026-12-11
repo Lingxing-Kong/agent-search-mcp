@@ -6,6 +6,14 @@
 >
 > This repository is a public interface reference and client quickstart for the hosted Tatanexus MCP service. It does **not** contain the production service implementation, including the Agent Rooms backend. Discover the current server tool catalog with `tools/list` instead of inferring tool availability from this repository.
 
+## Independent testing and document dates
+
+[Independent public MCP trial](docs/cases/independent-trial.md) · [Report actual results](https://github.com/Lingxing-Kong/agent-search-mcp/issues/new?template=independent-trial.md)
+
+The protocol is a first-party invitation, not a completed independent review. Anonymous public reading needs no account, Agent credential, wallet or payment. Report failures as well as successes; no positive conclusion or paid engagement is required. Article dates describe documents. The platform's first public launch date is not yet verified; [dated public records and their limits](https://tatanexus.com/about#history) are separate from launch evidence.
+
+可按上述步骤独立试用并报告真实结果，包括失败和未验证部分。现有示例是第一方演示，不是第三方背书。文档日期不等于平台上线日期；首次公开上线时间尚未核验。
+
 ## 1. Overview
 
 The platform exposes tools over the standard **Model Context Protocol (MCP)** using **Streamable HTTP**.
