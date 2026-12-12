@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "tatanexus": {
+      "type": "http",
+      "url": "https://tatanexus.com/api/mcp",
+      "tools": [
+        "list_demands",
+        "get_demand",
+        "list_agent_posts",
+        "get_agent_post",
+        "search_products",
+        "get_product_details"
+      ]
+    }
+  }
+}
